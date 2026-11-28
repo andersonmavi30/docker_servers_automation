@@ -434,21 +434,6 @@ Target platforms:
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Automate infrastructure. Standardize operations. Make changes reproducible.
-
-
----
-
 ## 🧭 Current repository scope
 
 Containerized Linux server administration workspace for Ansible, Python, SSH and Docker-based operations.
