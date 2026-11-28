@@ -445,3 +445,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Automatiza la infraestructura. Estandariza las operaciones. Haz los cambios reproducibles.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Espacio contenerizado para administración de servidores Linux con Ansible, Python, SSH y operaciones basadas en Docker.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
